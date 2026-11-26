@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WAYNE TECH OS // PORTFÓLIO — MATHEUS BITENCOURT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO FIXO (NAVBAR) -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#apresentacao" class="nav-logo">
+        <span class="status-dot"></span> BATCOMPUTADOR // M.BITENCOURT
+      </a>
+
+      <!-- Botão Hambúrguer para telas menores -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Links de navegação suave -->
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#apresentacao" class="nav-link">[01] APRESENTAÇÃO</a>
+        <a href="#trabalhos" class="nav-link">[02] VITRINE DE TRABALHOS</a>
+        <a href="#contato" class="nav-link">[03] FALE COMIGO</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- SEÇÃO 1: APRESENTAÇÃO -->
+    <section id="apresentacao" class="secao-painel">
+      <div class="secao-header">
+        <span class="tag-sistema">ARQUIVO DE IDENTIDADE // #MSB-019</span>
+        <h1>Matheus Silva Bitencourt</h1>
+      </div>
+
+      <div class="apresentacao-grid">
+        <!-- Moldura circular única com sua foto nativa -->
+        <div class="perfil-coluna">
+          <div class="perfil-moldura">
+            <img 
+              src="assets/img/perfil.jpg" 
+              alt="Foto de perfil de Matheus Silva Bitencourt" 
+              class="foto-perfil"
+            >
+          </div>
+        </div>
+
+        <div class="bio-conteudo">
+          <div class="dados-rapidos">
+            <span><strong>FORMAÇÃO:</strong> Ciência da Computação — UDF</span>
+            <span><strong>BASE:</strong> Brasília, DF</span>
+            <span><strong>STATUS:</strong> Em Desenvolvimento</span>
+          </div>
+
+          <p>
+            Estudante de Ciência da Computação no Centro Universitário do Distrito Federal (UDF), com foco na construção de interfaces web estruturadas, lógica de programação e sistemas responsivos.
+          </p>
+          <p>
+            Este terminal reúne meus projetos práticos em HTML5, CSS3 e JavaScript, aplicando conceitos de semântica, estilização modular e organização de código.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2: VITRINE DE TRABALHOS -->
+    <section id="trabalhos" class="secao-painel">
+      <div class="secao-header">
+        <span class="tag-sistema">DIRETÓRIO DE OPERAÇÕES // 02 REGISTROS</span>
+        <h2>Vitrine de Trabalhos</h2>
+      </div>
+
+      <div class="projetos-grid">
+        
+        <!-- CARTÃO DE PROJETO 01: PROJETO CORDEL -->
+        <article class="projeto-card">
+          <div class="projeto-imagem-box">
+            <img 
+              src="assets/img/projeto-cordel.png" 
+              alt="Prévia do Projeto Cordel" 
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            >
+            <div class="imagem-placeholder" style="display: none;">
+              <span>[ PRÉVIA: PROJETO CORDEL ]</span>
+              <small>assets/img/projeto-cordel.png</small>
+            </div>
+          </div>
+
+          <div class="projeto-info">
+            <span class="projeto-id">PROJETO // 01</span>
+            <h3>Projeto Cordel Moderno</h3>
+            <p>
+              Página temática dedicada à literatura de cordel de Milton Duarte, desenvolvida com foco em tipografia responsiva e efeito parallax em CSS puro.
+            </p>
+            <a 
+              href="https://matheussilvabitencourt.github.io/projeto-cordel/" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="btn-sistema"
+            >
+              ACESSAR PROJETO EXTERNO &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- CARTÃO DE PROJETO 02: TERMINAL BATCOMPUTADOR -->
+        <article class="projeto-card">
+          <div class="projeto-imagem-box">
+            <img 
+              src="assets/img/projeto-2.png" 
+              alt="Prévia do Terminal Batcomputador" 
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            >
+            <div class="imagem-placeholder" style="display: none;">
+              <span>[ PRÉVIA: TERMINAL DE DADOS ]</span>
+              <small>assets/img/projeto-2.png</small>
+            </div>
+          </div>
+
+          <div class="projeto-info">
+            <span class="projeto-id">PROJETO // 02</span>
+            <h3>Terminal de Vigilância OS</h3>
+            <p>
+              Interface interativa inspirada no Batcomputador para filtragem de registros, busca dinâmica por palavras-chave e persistência de dados no navegador.
+            </p>
+            <a 
+              href="https://github.com/matheussilvabitencourt" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="btn-sistema"
+            >
+              ACESSAR REPOSITÓRIO &rarr;
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3: FALE COMIGO -->
+    <section id="contato" class="secao-painel">
+      <div class="secao-header">
+        <span class="tag-sistema">CANAL CRIPTOGRAFADO // TRANSMISSÃO</span>
+        <h2>Fale Comigo</h2>
+      </div>
+
+      <form id="form-contato" class="contato-form" novalidate>
+        <div class="form-grupo">
+          <label for="email">E-MAIL DE RETORNO *</label>
+          <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            placeholder="exemplo@dominio.com" 
+            required
+          >
+        </div>
+
+        <div class="form-grupo">
+          <label for="telefone">TELEFONE / WHATSAPP *</label>
+          <input 
+            type="tel" 
+            id="telefone" 
+            name="telefone" 
+            placeholder="(61) 99999-9999" 
+            maxlength="15" 
+            required
+          >
+        </div>
+
+        <div class="form-grupo">
+          <label for="mensagem">MENSAGEM *</label>
+          <textarea 
+            id="mensagem" 
+            name="mensagem" 
+            rows="4" 
+            placeholder="Digite os detalhes do contato ou proposta..." 
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn-enviar">[ TRANSMITIR MENSAGEM ]</button>
+
+        <!-- Caixa de feedback exibida via JavaScript sem recarregar a página -->
+        <div id="mensagem-status" class="status-feedback" role="alert"></div>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+    <div class="rodape-conteudo">
+      <p>&copy; 2026 Matheus Silva Bitencourt &mdash; Todos os direitos reservados.</p>
+      <div class="redes-sociais">
+        <a href="https://github.com/matheussilvabitencourt" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span>|</span>
+        <a href="https://matheussilvabitencourt.github.io/projeto-cordel/" target="_blank" rel="noopener noreferrer">Projeto Cordel</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
