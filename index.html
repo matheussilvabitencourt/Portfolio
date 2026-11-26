@@ -8,21 +8,18 @@
 </head>
 <body>
 
-  <!-- CABEÇALHO FIXO (NAVBAR) -->
   <header class="navbar">
     <div class="nav-container">
       <a href="#apresentacao" class="nav-logo">
         <span class="status-dot"></span> BATCOMPUTADOR // M.BITENCOURT
       </a>
 
-      <!-- Botão Hambúrguer para telas menores -->
       <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false">
         <span class="bar"></span>
         <span class="bar"></span>
         <span class="bar"></span>
       </button>
 
-      <!-- Links de navegação suave -->
       <nav class="nav-menu" id="nav-menu">
         <a href="#apresentacao" class="nav-link">[01] APRESENTAÇÃO</a>
         <a href="#trabalhos" class="nav-link">[02] VITRINE DE TRABALHOS</a>
@@ -33,7 +30,6 @@
 
   <main class="container">
 
-    <!-- SEÇÃO 1: APRESENTAÇÃO -->
     <section id="apresentacao" class="secao-painel">
       <div class="secao-header">
         <span class="tag-sistema">ARQUIVO DE IDENTIDADE // #MSB-019</span>
@@ -41,11 +37,10 @@
       </div>
 
       <div class="apresentacao-grid">
-        <!-- Moldura circular única com sua foto nativa -->
         <div class="perfil-coluna">
           <div class="perfil-moldura">
             <img 
-              src="assets/img/perfil.jpg" 
+              src="perfil.jpg" 
               alt="Foto de perfil de Matheus Silva Bitencourt" 
               class="foto-perfil"
             >
@@ -69,7 +64,6 @@
       </div>
     </section>
 
-    <!-- SEÇÃO 2: VITRINE DE TRABALHOS -->
     <section id="trabalhos" class="secao-painel">
       <div class="secao-header">
         <span class="tag-sistema">DIRETÓRIO DE OPERAÇÕES // 02 REGISTROS</span>
@@ -78,7 +72,6 @@
 
       <div class="projetos-grid">
         
-        <!-- CARTÃO DE PROJETO 01: PROJETO CORDEL -->
         <article class="projeto-card">
           <div class="projeto-imagem-box">
             <img 
@@ -109,7 +102,6 @@
           </div>
         </article>
 
-        <!-- CARTÃO DE PROJETO 02: TERMINAL BATCOMPUTADOR -->
         <article class="projeto-card">
           <div class="projeto-imagem-box">
             <img 
@@ -143,7 +135,6 @@
       </div>
     </section>
 
-    <!-- SEÇÃO 3: FALE COMIGO -->
     <section id="contato" class="secao-painel">
       <div class="secao-header">
         <span class="tag-sistema">CANAL CRIPTOGRAFADO // TRANSMISSÃO</span>
@@ -187,14 +178,12 @@
 
         <button type="submit" class="btn-enviar">[ TRANSMITIR MENSAGEM ]</button>
 
-        <!-- Caixa de feedback exibida via JavaScript sem recarregar a página -->
         <div id="mensagem-status" class="status-feedback" role="alert"></div>
       </form>
     </section>
 
   </main>
 
-  <!-- RODAPÉ -->
   <footer class="rodape">
     <div class="rodape-conteudo">
       <p>&copy; 2026 Matheus Silva Bitencourt &mdash; Todos os direitos reservados.</p>
