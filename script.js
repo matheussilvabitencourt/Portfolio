@@ -1,6 +1,4 @@
-// ============================================================
-// 1. MENU HAMBÚRGUER RESPONSIVO
-// ============================================================
+
 const menuToggle = document.getElementById('menu-toggle');
 const navMenu = document.getElementById('nav-menu');
 const navLinks = document.querySelectorAll('.nav-link');
@@ -17,9 +15,6 @@ navLinks.forEach(link => {
   });
 });
 
-// ============================================================
-// 2. MÁSCARA DE TELEFONE NO CAMPO DE CONTATO
-// ============================================================
 const inputTelefone = document.getElementById('telefone');
 
 inputTelefone.addEventListener('input', (evento) => {
@@ -40,9 +35,6 @@ inputTelefone.addEventListener('input', (evento) => {
   evento.target.value = valor;
 });
 
-// ============================================================
-// 3. VALIDAÇÃO E ENVIO DO FORMULÁRIO SEM RECARREGAR A PÁGINA
-// ============================================================
 const formContato = document.getElementById('form-contato');
 const statusFeedback = document.getElementById('mensagem-status');
 
