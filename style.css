@@ -1,0 +1,467 @@
+/* ============================================================
+   CONFIGURAÇÕES GERAIS E PALETA TEMA BATCOMPUTADOR (DARK MODE)
+   ============================================================ */
+:root {
+  --bg-principal: #07090d;
+  --bg-painel: #0d121a;
+  --bg-cartao: #111822;
+  --borda: #1e2d3d;
+  --azul-sistema: #38bdf8;
+  --ambar-alerta: #f59e0b;
+  --verde-ok: #10b981;
+  --erro-cor: #ef4444;
+  --texto-principal: #e2e8f0;
+  --texto-secundario: #94a3b8;
+  --fonte-mono: 'Consolas', 'Courier New', monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  background-color: var(--bg-principal);
+  background-image: 
+    linear-gradient(to right, rgba(30, 45, 61, 0.25) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 45, 61, 0.25) 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: var(--texto-principal);
+  font-family: var(--fonte-mono);
+  line-height: 1.6;
+}
+
+/* ============================================================
+   CABEÇALHO FIXO (NAVBAR)
+   ============================================================ */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(13, 18, 26, 0.95);
+  border-bottom: 2px solid var(--azul-sistema);
+  z-index: 1000;
+  backdrop-filter: blur(6px);
+}
+
+.nav-container {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  color: var(--azul-sistema);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95rem;
+  letter-spacing: 1.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--verde-ok);
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 22px;
+}
+
+.nav-link {
+  color: var(--texto-principal);
+  text-decoration: none;
+  font-size: 0.82rem;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: var(--azul-sistema);
+}
+
+/* Botão Hambúrguer (oculto no desktop) */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: transparent;
+  border: 1px solid var(--borda);
+  padding: 8px;
+  cursor: pointer;
+}
+
+.menu-toggle .bar {
+  width: 22px;
+  height: 2px;
+  background-color: var(--azul-sistema);
+  transition: 0.3s;
+}
+
+/* ============================================================
+   ESTRUTURA PRINCIPAL E PAINÉIS
+   ============================================================ */
+.container {
+  max-width: 1050px;
+  margin: 95px auto 30px auto;
+  padding: 0 20px;
+}
+
+.secao-painel {
+  background-color: var(--bg-painel);
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--azul-sistema);
+  padding: 28px;
+  margin-bottom: 28px;
+}
+
+.secao-header {
+  border-bottom: 1px solid var(--borda);
+  padding-bottom: 12px;
+  margin-bottom: 22px;
+}
+
+.tag-sistema {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--ambar-alerta);
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+.secao-header h1,
+.secao-header h2 {
+  font-size: 1.4rem;
+  color: var(--texto-principal);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ============================================================
+   SEÇÃO 1: APRESENTAÇÃO E FOTO CIRCULAR
+   ============================================================ */
+.apresentacao-grid {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.perfil-coluna {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.perfil-moldura {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  border: 2px solid var(--azul-sistema);
+  padding: 5px;
+  background-color: var(--bg-principal);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.foto-perfil {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+}
+
+.dados-rapidos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+  font-size: 0.8rem;
+}
+
+.dados-rapidos span {
+  background-color: var(--bg-cartao);
+  border: 1px solid var(--borda);
+  padding: 4px 10px;
+  color: var(--texto-secundario);
+}
+
+.dados-rapidos strong {
+  color: var(--azul-sistema);
+}
+
+.bio-conteudo p {
+  font-size: 0.9rem;
+  color: var(--texto-secundario);
+  margin-bottom: 10px;
+}
+
+/* ============================================================
+   SEÇÃO 2: VITRINE DE TRABALHOS (CSS GRID COM 2 CARTÕES)
+   ============================================================ */
+.projetos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.projeto-card {
+  background-color: var(--bg-cartao);
+  border: 1px solid var(--borda);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: border-color 0.2s;
+}
+
+.projeto-card:hover {
+  border-color: var(--azul-sistema);
+}
+
+.projeto-imagem-box {
+  width: 100%;
+  height: 190px;
+  background-color: #080b10;
+  border-bottom: 1px solid var(--borda);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.projeto-imagem-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.imagem-placeholder {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--azul-sistema);
+  font-size: 0.8rem;
+  padding: 15px;
+}
+
+.imagem-placeholder small {
+  color: var(--texto-secundario);
+  margin-top: 6px;
+  font-size: 0.72rem;
+}
+
+.projeto-info {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.projeto-id {
+  font-size: 0.72rem;
+  color: var(--azul-sistema);
+  margin-bottom: 6px;
+}
+
+.projeto-info h3 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: var(--texto-principal);
+}
+
+.projeto-info p {
+  font-size: 0.85rem;
+  color: var(--texto-secundario);
+  margin-bottom: 18px;
+  flex-grow: 1;
+}
+
+.btn-sistema {
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  background-color: rgba(56, 189, 248, 0.1);
+  color: var(--azul-sistema);
+  border: 1px solid var(--azul-sistema);
+  padding: 10px 14px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.btn-sistema:hover {
+  background-color: var(--azul-sistema);
+  color: var(--bg-principal);
+}
+
+/* ============================================================
+   SEÇÃO 3: FORMULÁRIO DE CONTATO
+   ============================================================ */
+.contato-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 650px;
+}
+
+.form-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-grupo label {
+  font-size: 0.78rem;
+  color: var(--azul-sistema);
+  letter-spacing: 1px;
+}
+
+.form-grupo input,
+.form-grupo textarea {
+  background-color: var(--bg-principal);
+  border: 1px solid var(--borda);
+  color: var(--texto-principal);
+  padding: 11px 14px;
+  font-family: var(--fonte-mono);
+  font-size: 0.88rem;
+}
+
+.form-grupo input:focus,
+.form-grupo textarea:focus {
+  outline: none;
+  border-color: var(--azul-sistema);
+}
+
+.btn-enviar {
+  align-self: flex-start;
+  background-color: rgba(245, 158, 11, 0.12);
+  border: 1px solid var(--ambar-alerta);
+  color: var(--ambar-alerta);
+  padding: 11px 22px;
+  font-family: var(--fonte-mono);
+  font-size: 0.85rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-enviar:hover {
+  background-color: var(--ambar-alerta);
+  color: var(--bg-principal);
+}
+
+.status-feedback {
+  display: none;
+  padding: 12px 15px;
+  font-size: 0.84rem;
+  border: 1px solid transparent;
+}
+
+.status-feedback.sucesso {
+  display: block;
+  background-color: rgba(16, 185, 129, 0.12);
+  border-color: var(--verde-ok);
+  color: var(--verde-ok);
+}
+
+.status-feedback.erro {
+  display: block;
+  background-color: rgba(239, 68, 68, 0.12);
+  border-color: var(--erro-cor);
+  color: var(--erro-cor);
+}
+
+/* ============================================================
+   RODAPÉ
+   ============================================================ */
+.rodape {
+  background-color: var(--bg-painel);
+  border-top: 1px solid var(--borda);
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.rodape-conteudo {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.8rem;
+  color: var(--texto-secundario);
+}
+
+.redes-sociais {
+  display: flex;
+  gap: 12px;
+}
+
+.redes-sociais a {
+  color: var(--azul-sistema);
+  text-decoration: none;
+}
+
+.redes-sociais a:hover {
+  text-decoration: underline;
+}
+
+/* ============================================================
+   RESPONSIVIDADE (TABLETS E SMARTPHONES)
+   ============================================================ */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--bg-painel);
+    border-bottom: 2px solid var(--azul-sistema);
+    flex-direction: column;
+    padding: 16px 20px;
+    gap: 14px;
+  }
+
+  .nav-menu.ativo {
+    display: flex;
+  }
+
+  .apresentacao-grid {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .dados-rapidos {
+    justify-content: center;
+  }
+
+  .projetos-grid {
+    grid-template-columns: 1fr;
+  }
+}
