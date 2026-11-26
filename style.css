@@ -1,6 +1,4 @@
-/* ============================================================
-   CONFIGURAÇÕES GERAIS E PALETA TEMA BATCOMPUTADOR (DARK MODE)
-   ============================================================ */
+
 :root {
   --bg-principal: #07090d;
   --bg-painel: #0d121a;
@@ -37,9 +35,6 @@ body {
   line-height: 1.6;
 }
 
-/* ============================================================
-   CABEÇALHO FIXO (NAVBAR)
-   ============================================================ */
 .navbar {
   position: fixed;
   top: 0;
@@ -95,7 +90,7 @@ body {
   color: var(--azul-sistema);
 }
 
-/* Botão Hambúrguer (oculto no desktop) */
+
 .menu-toggle {
   display: none;
   flex-direction: column;
@@ -113,9 +108,6 @@ body {
   transition: 0.3s;
 }
 
-/* ============================================================
-   ESTRUTURA PRINCIPAL E PAINÉIS
-   ============================================================ */
 .container {
   max-width: 1050px;
   margin: 95px auto 30px auto;
@@ -152,9 +144,6 @@ body {
   letter-spacing: 1px;
 }
 
-/* ============================================================
-   SEÇÃO 1: APRESENTAÇÃO E FOTO CIRCULAR
-   ============================================================ */
 .apresentacao-grid {
   display: flex;
   align-items: center;
@@ -215,9 +204,6 @@ body {
   margin-bottom: 10px;
 }
 
-/* ============================================================
-   SEÇÃO 2: VITRINE DE TRABALHOS (CSS GRID COM 2 CARTÕES)
-   ============================================================ */
 .projetos-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -314,9 +300,6 @@ body {
   color: var(--bg-principal);
 }
 
-/* ============================================================
-   SEÇÃO 3: FORMULÁRIO DE CONTATO
-   ============================================================ */
 .contato-form {
   display: flex;
   flex-direction: column;
@@ -391,9 +374,6 @@ body {
   color: var(--erro-cor);
 }
 
-/* ============================================================
-   RODAPÉ
-   ============================================================ */
 .rodape {
   background-color: var(--bg-painel);
   border-top: 1px solid var(--borda);
@@ -427,9 +407,6 @@ body {
   text-decoration: underline;
 }
 
-/* ============================================================
-   RESPONSIVIDADE (TABLETS E SMARTPHONES)
-   ============================================================ */
 @media (max-width: 768px) {
   .menu-toggle {
     display: flex;
